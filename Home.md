@@ -1,1 +1,1 @@
-Welcome to the Algorithme wiki!
+`algorithme` `pseudo code` `scratch` `logique` 
