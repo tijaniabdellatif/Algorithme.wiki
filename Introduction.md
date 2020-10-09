@@ -26,6 +26,10 @@ c'est tout ce qui est liée à un ordinateur 👍
 
 [Exemple Algorithme Simple](https://ibb.co/h16Z3wd)
 
+## Pourquoi c'est indispensable  : 
 
+* C'est un langage commun, tous les utilisateurs peuvent lire une logique
+* Indépendant du langage du programmation, un algorithme peut être présentés par : `un flow chart`` un pseudo code ` ou `un graphique`
+* Un informaticien doit être capable de réaliser des algorithmes sont avoir des connaissances en programmation.
 
 
