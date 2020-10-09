@@ -8,8 +8,8 @@ c'est tout ce qui est liée à un ordinateur 👍
 
 * Développer des programmes et des logiciels 
 * Permettre : 
-> Communiquer (site web)
-> Gérer (Logiciel gestion des employées)
-> Organiser (Jira)
-> Vendre (Site e commerce)
+`> Communiquer (site web)`
+`> Gérer (Logiciel gestion des employées)`
+`> Organiser (Jira)`
+`> Vendre (Site e commerce)`
 
